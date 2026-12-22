@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling>=1.18"]
+build-backend = "hatchling.build"
+
+[project]
+name = "calculo-solar-chile"
+version = "1.0.0"
+description = "Cálculo solar para Chile: horas de sol y tarifa eléctrica de las 346 comunas, generación de paneles solares y ahorro con Net Billing. Datos de SolarPro Chile."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "SolarPro Chile" }]
+keywords = ["solar", "chile", "net-billing", "paneles-solares", "fotovoltaica", "energia", "energia-solar", "tarifa-electrica", "explorador-solar", "comunas"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Operating System :: OS Independent",
+  "Natural Language :: Spanish",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://www.solarprochile.com/datos-abiertos"
+Documentation = "https://www.solarprochile.com/datos-abiertos"
+"SolarPro Chile" = "https://www.solarprochile.com"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/calculo_solar_chile"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/calculo_solar_chile", "tests", "README.md", "LICENSE", "LICENSE-DATOS", "pyproject.toml"]

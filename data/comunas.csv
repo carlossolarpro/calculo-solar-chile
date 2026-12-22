@@ -1,0 +1,347 @@
+comuna,region,zona,tarifa_disponible,distribuidora,pliego_id,pliego_vigente_desde,tarifa_bt1_clp_kwh,cargo_fijo_clp_mes,inyeccion_clp_kwh,cargo_fijo_e_inyeccion_confirmados,tarifa_aproximada,tarifa_fuente_url,tarifa_consultada,sol_disponible,sol_estimado,sol_estimacion,rango_mensual_estimado,hsp_anual,hsp_mes_min,mes_min,hsp_mes_max,mes_max,hsp_ene,hsp_feb,hsp_mar,hsp_abr,hsp_may,hsp_jun,hsp_jul,hsp_ago,hsp_sep,hsp_oct,hsp_nov,hsp_dic,supuesto_pr,generacion_teorica_kwh_kwp_ano,sol_fuente_url,sol_consultado,pagina_solarpro
+Arica,Arica y Parinacota,norte,true,CGE,cge,2026-12-01,276.244,1080.41,115.538,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Camarones,Arica y Parinacota,norte,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Putre,Arica y Parinacota,norte,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+General Lagos,Arica y Parinacota,norte,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Iquique,Tarapacá,norte,true,CGE,cge,2026-12-01,267.038,1080.41,108.428,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Alto Hospicio,Tarapacá,norte,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Pozo Almonte,Tarapacá,norte,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Camiña,Tarapacá,norte,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Colchane,Tarapacá,norte,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Huara,Tarapacá,norte,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Pica,Tarapacá,norte,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Antofagasta,Antofagasta,norte,true,CGE,cge,2026-12-01,270.636,1080.41,112.654,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,6.13,4.19,julio,7.67,febrero,7.55,7.67,7.21,5.94,5.01,4.28,4.19,4.81,5.62,6.52,7.16,7.57,0.8,1790,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/antofagasta
+Mejillones,Antofagasta,norte,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Sierra Gorda,Antofagasta,norte,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Taltal,Antofagasta,norte,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Calama,Antofagasta,norte,true,CGE,cge,2026-12-01,270.636,1080.41,112.654,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Ollagüe,Antofagasta,norte,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+San Pedro de Atacama,Antofagasta,norte,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Tocopilla,Antofagasta,norte,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+María Elena,Antofagasta,norte,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Copiapó,Atacama,norte,true,CGE,cge,2026-12-01,266.961,1080.41,111.97,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,7.02,5.47,junio,7.88,febrero,7.82,7.88,7.61,6.64,5.66,5.47,5.79,6.52,7.41,7.75,7.83,7.81,0.8,2050,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/copiapo
+Caldera,Atacama,norte,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Tierra Amarilla,Atacama,norte,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Chañaral,Atacama,norte,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Diego de Almagro,Atacama,norte,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Vallenar,Atacama,norte,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Alto del Carmen,Atacama,norte,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Freirina,Atacama,norte,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Huasco,Atacama,norte,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+La Serena,Coquimbo,norte_chico,true,CGE,cge,2026-12-01,275.177,1080.41,115.8,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,5.35,3.86,mayo,6.81,febrero,6.71,6.81,5.74,4.57,3.86,3.91,4.11,4.52,5.16,5.97,6.16,6.66,0.8,1562,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/la-serena
+Coquimbo,Coquimbo,norte_chico,true,CGE,cge,2026-12-01,275.177,1080.41,115.8,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Andacollo,Coquimbo,norte_chico,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+La Higuera,Coquimbo,norte_chico,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Paiguano,Coquimbo,norte_chico,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Vicuña,Coquimbo,norte_chico,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Illapel,Coquimbo,norte_chico,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Canela,Coquimbo,norte_chico,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Los Vilos,Coquimbo,norte_chico,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Salamanca,Coquimbo,norte_chico,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Ovalle,Coquimbo,norte_chico,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Combarbalá,Coquimbo,norte_chico,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Monte Patria,Coquimbo,norte_chico,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Punitaqui,Coquimbo,norte_chico,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Río Hurtado,Coquimbo,norte_chico,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Valparaíso,Valparaíso,central,true,Chilquinta Distribución,chilquinta,2026-12-01,293.204,1263.16,120.493,true,false,https://a.storyblok.com/f/82872/x/e1528826cb/suministro_chilquinta_202612.pdf,2026-12,true,false,,false,5.17,2.78,julio,7.01,diciembre,6.95,6.65,6.01,4.67,3,2.83,2.78,3.75,5.3,6.29,6.77,7.01,0.8,1510,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/valparaiso
+Casablanca,Valparaíso,central,true,"Empresa Eléctrica de Casablanca (EDECSA, filial Chilquinta)",edecsa,2026-12-01,275.274,1252.36,81.049,true,false,https://a.storyblok.com/f/271216/x/ad50af2fc8/suministro_edecsa_202612.pdf,2026-12,true,false,,false,5.83,3.64,junio,7.59,enero,7.59,7.46,7.02,5.62,3.94,3.64,3.79,4.41,5.41,6.38,7.1,7.57,0.8,1702,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/casablanca
+Concón,Valparaíso,central,true,Chilquinta Distribución,chilquinta,2026-12-01,283.636,1263.16,112.453,true,false,https://a.storyblok.com/f/82872/x/e1528826cb/suministro_chilquinta_202612.pdf,2026-12,true,true,"con el dato de Viña del Mar, la comuna consultada más cercana",false,5.4,3.08,junio,6.95,enero,,,,,,,,,,,,,0.8,1577,https://solar.minenergia.cl/,,https://www.solarprochile.com/solar-en/concon
+Juan Fernández,Valparaíso,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Puchuncaví,Valparaíso,central,true,Chilquinta Distribución,chilquinta,2026-12-01,200.177,1263.16,42.319,true,false,https://a.storyblok.com/f/82872/x/e1528826cb/suministro_chilquinta_202612.pdf,2026-12,true,false,,false,5.37,3.5,junio,6.93,enero,6.93,6.71,6.15,5.12,3.63,3.5,3.77,4.34,4.98,5.95,6.49,6.84,0.8,1568,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/puchuncavi
+Quintero,Valparaíso,central,true,Chilquinta Distribución,chilquinta,2026-12-01,221.016,1263.16,59.831,true,false,https://a.storyblok.com/f/82872/x/e1528826cb/suministro_chilquinta_202612.pdf,2026-12,true,false,,false,5.07,3.21,mayo,6.83,enero,6.83,6.55,5.36,4.36,3.21,3.21,3.35,3.94,4.79,5.89,6.53,6.83,0.8,1480,https://solar.minenergia.cl/,2026-12,https://www.solarprochile.com/solar-en/quintero
+Viña del Mar,Valparaíso,central,true,Chilquinta Distribución,chilquinta,2026-12-01,293.204,1263.16,120.493,true,false,https://a.storyblok.com/f/82872/x/e1528826cb/suministro_chilquinta_202612.pdf,2026-12,true,false,,false,5.42,3.51,junio,7.01,diciembre,6.97,6.71,5.97,4.96,3.63,3.51,3.68,4.33,5.29,6.22,6.73,7.01,0.8,1583,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/vina-del-mar
+Isla de Pascua,Valparaíso,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Los Andes,Valparaíso,central,true,Chilquinta Distribución,chilquinta,2026-12-01,283.636,1263.16,112.453,true,false,https://a.storyblok.com/f/82872/x/e1528826cb/suministro_chilquinta_202612.pdf,2026-12,true,false,,false,6.27,3.91,julio,8.11,febrero,8.07,8.11,7.61,6.22,4.5,3.93,3.91,4.54,5.85,6.78,7.67,8.05,0.8,1831,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/los-andes
+Calle Larga,Valparaíso,central,true,Chilquinta Distribución,chilquinta,2026-12-01,293.204,1263.16,120.493,true,false,https://a.storyblok.com/f/82872/x/e1528826cb/suministro_chilquinta_202612.pdf,2026-12,true,false,,false,6.29,3.94,julio,8.13,febrero,8.06,8.13,7.62,6.18,4.52,3.95,3.94,4.62,5.87,6.8,7.69,8.06,0.8,1837,https://solar.minenergia.cl/,2026-12,https://www.solarprochile.com/solar-en/calle-larga
+Rinconada,Valparaíso,central,true,Chilquinta Distribución,chilquinta,2026-12-01,283.636,1263.16,112.453,true,false,https://a.storyblok.com/f/82872/x/e1528826cb/suministro_chilquinta_202612.pdf,2026-12,true,false,,false,6.28,3.98,julio,8.13,febrero,8.07,8.13,7.6,6.16,4.54,3.99,3.98,4.61,5.74,6.83,7.7,8.05,0.8,1834,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/rinconada
+San Esteban,Valparaíso,central,true,Chilquinta Distribución,chilquinta,2026-12-01,283.636,1263.16,112.453,true,false,https://a.storyblok.com/f/82872/x/e1528826cb/suministro_chilquinta_202612.pdf,2026-12,true,false,,false,6.24,3.84,julio,8.1,febrero,8.05,8.1,7.61,6.19,4.53,3.97,3.84,4.48,5.68,6.71,7.66,8.05,0.8,1822,https://solar.minenergia.cl/,2026-12,https://www.solarprochile.com/solar-en/san-esteban
+La Ligua,Valparaíso,central,true,CGE,cge,2026-12-01,265.98,1080.41,108.071,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,5.57,3.71,junio,7.23,enero,7.23,6.97,6.67,5.48,4.05,3.71,3.83,4.35,4.92,5.92,6.64,7.1,0.8,1626,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/la-ligua
+Cabildo,Valparaíso,central,true,CGE,cge,2026-12-01,265.98,1080.41,108.071,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,6.04,3.8,junio,7.82,enero,7.82,7.69,7.32,5.9,4.41,3.8,4.05,4.61,5.45,6.47,7.29,7.69,0.8,1764,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/cabildo
+Papudo,Valparaíso,central,true,CGE,cge,2026-12-01,275.177,1080.41,115.8,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,5.1,3.26,junio,6.67,enero,6.67,6.54,5.66,4.75,3.33,3.26,3.44,4.09,4.78,5.76,6.26,6.66,0.8,1489,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/papudo
+Petorca,Valparaíso,central,true,CGE,cge,2026-12-01,265.98,1080.41,108.071,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,6.37,3.81,junio,8.12,febrero,8.07,8.12,7.6,6.3,4.45,3.81,3.95,4.97,6.15,7.07,7.85,8.08,0.8,1860,https://solar.minenergia.cl/,2026-12,https://www.solarprochile.com/solar-en/petorca
+Zapallar,Valparaíso,central,true,CGE,cge,2026-12-01,275.177,1080.41,115.8,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,5,3.26,junio,6.45,diciembre,6.4,6.28,5.44,4.63,3.41,3.26,3.5,4.15,4.81,5.65,6.05,6.45,0.8,1460,https://solar.minenergia.cl/,2026-12,https://www.solarprochile.com/solar-en/zapallar
+Quillota,Valparaíso,central,true,Chilquinta Distribución,chilquinta,2026-12-01,256.527,1263.16,89.672,true,false,https://a.storyblok.com/f/82872/x/e1528826cb/suministro_chilquinta_202612.pdf,2026-12,true,false,,false,5.79,3.82,junio,7.53,enero,7.53,7.29,6.82,5.61,4.2,3.82,3.91,4.47,5.26,6.23,6.93,7.35,0.8,1691,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/quillota
+La Calera,Valparaíso,central,true,Chilquinta Distribución,chilquinta,2026-12-01,293.204,1263.16,120.493,true,false,https://a.storyblok.com/f/82872/x/e1528826cb/suministro_chilquinta_202612.pdf,2026-12,true,false,,false,5.91,3.96,julio,7.68,enero,7.68,7.48,7.05,5.79,4.36,3.97,3.96,4.54,5.32,6.3,7.06,7.48,0.8,1726,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/la-calera
+Hijuelas,Valparaíso,central,true,Chilquinta Distribución,chilquinta,2026-12-01,293.204,1263.16,120.493,true,false,https://a.storyblok.com/f/82872/x/e1528826cb/suministro_chilquinta_202612.pdf,2026-12,true,false,,false,5.9,3.97,julio,7.66,enero,7.66,7.48,7.07,5.79,4.34,3.98,3.97,4.47,5.32,6.22,7.01,7.47,0.8,1723,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/hijuelas
+La Cruz,Valparaíso,central,true,Chilquinta Distribución,chilquinta,2026-12-01,293.204,1263.16,120.493,true,false,https://a.storyblok.com/f/82872/x/e1528826cb/suministro_chilquinta_202612.pdf,2026-12,true,false,,false,5.6,3.34,junio,7.63,enero,7.63,7.38,6.84,5.28,3.66,3.34,3.4,3.95,5.15,6.21,6.97,7.43,0.8,1635,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/la-cruz
+Nogales,Valparaíso,central,true,Chilquinta Distribución,chilquinta,2026-12-01,293.204,1263.16,120.493,true,false,https://a.storyblok.com/f/82872/x/e1528826cb/suministro_chilquinta_202612.pdf,2026-12,true,false,,false,5.9,3.93,julio,7.72,enero,7.72,7.55,7,5.68,4.33,3.96,3.93,4.47,5.28,6.31,7.04,7.48,0.8,1723,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/nogales
+San Antonio,Valparaíso,central,true,Chilquinta Distribución,chilquinta,2026-12-01,283.636,1263.16,112.453,true,false,https://a.storyblok.com/f/82872/x/e1528826cb/suministro_chilquinta_202612.pdf,2026-12,true,true,"con el dato de Valparaíso, del mismo litoral central",false,5.2,3.66,mayo,6.83,enero,,,,,,,,,,,,,0.8,1518,https://solar.minenergia.cl/,,https://www.solarprochile.com/solar-en/san-antonio
+Algarrobo,Valparaíso,central,true,"Compañía Eléctrica del Litoral (76,48% Chilquinta)",litoral,2026-12-01,270.647,2346.18,85.283,true,false,https://a.storyblok.com/f/188585/x/d9c1500008/suministro_litoral_202612.pdf,2026-12,true,false,,false,5.23,3.24,mayo,6.86,enero,6.86,6.66,5.81,4.62,3.24,3.31,3.41,4.01,5.23,6.2,6.57,6.85,0.8,1527,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/algarrobo
+Cartagena,Valparaíso,central,true,"Compañía Eléctrica del Litoral (76,48% Chilquinta)",litoral,2026-12-01,270.647,2346.18,85.283,true,false,https://a.storyblok.com/f/188585/x/d9c1500008/suministro_litoral_202612.pdf,2026-12,true,false,,false,5.43,3.68,mayo,6.89,enero,6.89,6.7,6.05,5.12,3.68,3.69,3.78,4.38,5.37,6.12,6.58,6.8,0.8,1586,https://solar.minenergia.cl/,2026-12,https://www.solarprochile.com/solar-en/cartagena
+El Quisco,Valparaíso,central,true,"Compañía Eléctrica del Litoral (76,48% Chilquinta)",litoral,2026-12-01,270.647,2346.18,85.283,true,false,https://a.storyblok.com/f/188585/x/d9c1500008/suministro_litoral_202612.pdf,2026-12,true,false,,false,5.34,3.47,mayo,6.79,enero,6.79,6.6,5.85,5.01,3.47,3.52,3.7,4.38,5.38,6.14,6.48,6.76,0.8,1559,https://solar.minenergia.cl/,2026-12,https://www.solarprochile.com/solar-en/el-quisco
+El Tabo,Valparaíso,central,true,"Compañía Eléctrica del Litoral (76,48% Chilquinta)",litoral,2026-12-01,270.647,2346.18,85.283,true,false,https://a.storyblok.com/f/188585/x/d9c1500008/suministro_litoral_202612.pdf,2026-12,true,false,,false,5.36,3.51,mayo,6.78,enero,6.78,6.58,5.88,5,3.51,3.6,3.77,4.38,5.36,6.12,6.53,6.77,0.8,1565,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/el-tabo
+Santo Domingo,Valparaíso,central,true,Chilquinta Distribución,chilquinta,2026-12-01,293.204,1263.16,120.493,true,false,https://a.storyblok.com/f/82872/x/e1528826cb/suministro_chilquinta_202612.pdf,2026-12,true,false,,false,5.42,3.65,junio,6.87,enero,6.87,6.64,5.91,5.08,3.7,3.65,3.76,4.41,5.43,6.2,6.6,6.78,0.8,1583,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/santo-domingo
+San Felipe,Valparaíso,central,true,Chilquinta Distribución,chilquinta,2026-12-01,293.204,1263.16,120.493,true,false,https://a.storyblok.com/f/82872/x/e1528826cb/suministro_chilquinta_202612.pdf,2026-12,true,false,,false,6.36,4.06,julio,8.12,febrero,8.06,8.12,7.61,6.22,4.67,4.09,4.06,4.73,6.03,6.94,7.74,8.04,0.8,1857,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/san-felipe
+Catemu,Valparaíso,central,true,Chilquinta Distribución,chilquinta,2026-12-01,283.636,1263.16,112.453,true,false,https://a.storyblok.com/f/82872/x/e1528826cb/suministro_chilquinta_202612.pdf,2026-12,true,false,,false,6.31,3.94,junio,7.99,enero,7.99,7.99,7.46,6.19,4.67,3.94,4.13,4.82,5.95,6.93,7.7,7.97,0.8,1843,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/catemu
+Llaillay,Valparaíso,central,true,Chilquinta Distribución,chilquinta,2026-12-01,277.519,1263.16,107.313,true,false,https://a.storyblok.com/f/82872/x/e1528826cb/suministro_chilquinta_202612.pdf,2026-12,true,false,,false,6.29,4.1,junio,7.98,enero,7.98,7.98,7.42,6.16,4.57,4.1,4.1,4.77,5.94,6.89,7.67,7.95,0.8,1837,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/llay-llay
+Panquehue,Valparaíso,central,true,Chilquinta Distribución,chilquinta,2026-12-01,283.636,1263.16,112.453,true,false,https://a.storyblok.com/f/82872/x/e1528826cb/suministro_chilquinta_202612.pdf,2026-12,true,false,,false,6.34,3.95,junio,8.03,enero,8.03,8.02,7.55,6.26,4.63,3.95,4.12,4.91,5.95,6.89,7.75,8.02,0.8,1851,https://solar.minenergia.cl/,2026-12,https://www.solarprochile.com/solar-en/panquehue
+Putaendo,Valparaíso,central,true,Chilquinta Distribución,chilquinta,2026-12-01,293.204,1263.16,120.493,true,false,https://a.storyblok.com/f/82872/x/e1528826cb/suministro_chilquinta_202612.pdf,2026-12,true,false,,false,6.4,4.08,junio,8.14,febrero,8.09,8.14,7.66,6.14,4.7,4.08,4.11,4.88,6.07,7.01,7.82,8.09,0.8,1869,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/putaendo
+Santa María,Valparaíso,central,true,Chilquinta Distribución,chilquinta,2026-12-01,293.204,1263.16,120.493,true,false,https://a.storyblok.com/f/82872/x/e1528826cb/suministro_chilquinta_202612.pdf,2026-12,true,false,,false,6.32,4.03,julio,8.09,febrero,8.07,8.09,7.61,6.27,4.6,4.07,4.03,4.65,5.82,6.85,7.69,8.04,0.8,1845,https://solar.minenergia.cl/,2026-12,https://www.solarprochile.com/solar-en/santa-maria
+Quilpué,Valparaíso,central,true,Chilquinta Distribución,chilquinta,2026-12-01,293.204,1263.16,120.493,true,false,https://a.storyblok.com/f/82872/x/e1528826cb/suministro_chilquinta_202612.pdf,2026-12,true,false,,false,5.68,3.71,junio,7.28,enero,7.28,7.06,6.69,5.44,3.88,3.71,3.8,4.41,5.39,6.31,6.91,7.26,0.8,1659,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/quilpue
+Limache,Valparaíso,central,true,Chilquinta Distribución,chilquinta,2026-12-01,293.204,1263.16,120.493,true,false,https://a.storyblok.com/f/82872/x/e1528826cb/suministro_chilquinta_202612.pdf,2026-12,true,false,,false,5.74,3.71,junio,7.48,enero,7.48,7.26,6.79,5.55,4.05,3.71,3.86,4.41,5.23,6.24,6.9,7.34,0.8,1676,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/limache
+Olmué,Valparaíso,central,true,Chilquinta Distribución,chilquinta,2026-12-01,293.204,1263.16,120.493,true,false,https://a.storyblok.com/f/82872/x/e1528826cb/suministro_chilquinta_202612.pdf,2026-12,true,false,,false,5.76,3.78,junio,7.55,enero,7.55,7.33,6.9,5.66,4.05,3.78,3.84,4.35,5.2,6.17,6.91,7.4,0.8,1682,https://solar.minenergia.cl/,2026-12,https://www.solarprochile.com/solar-en/olmue
+Villa Alemana,Valparaíso,central,true,Chilquinta Distribución,chilquinta,2026-12-01,293.204,1263.16,120.493,true,false,https://a.storyblok.com/f/82872/x/e1528826cb/suministro_chilquinta_202612.pdf,2026-12,true,false,,false,5.66,3.62,junio,7.35,enero,7.35,7.13,6.7,5.4,3.84,3.62,3.78,4.37,5.28,6.26,6.92,7.28,0.8,1653,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/villa-alemana
+Santiago,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,false,,false,5.74,3.45,junio,7.68,enero,7.68,7.6,7.02,5.61,4.01,3.45,3.49,4.01,5.2,6.1,7.15,7.58,0.8,1676,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/santiago
+Cerrillos,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,false,,false,5.76,3.46,junio,7.69,enero,,,,,,,,,,,,,0.8,1682,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/cerrillos
+Cerro Navia,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,false,,false,5.79,3.52,junio,7.69,enero,,,,,,,,,,,,,0.8,1691,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/cerro-navia
+Conchalí,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,false,,false,5.77,3.5,junio,7.69,enero,,,,,,,,,,,,,0.8,1685,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/conchali
+El Bosque,Metropolitana,central,true,CGE,cge,2026-12-01,248.512,1080.41,103.533,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,5.74,3.53,junio,7.64,enero,,,,,,,,,,,,,0.8,1676,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/el-bosque
+Estación Central,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,false,,false,5.74,3.43,junio,7.68,enero,,,,,,,,,,,,,0.8,1676,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/estacion-central
+Huechuraba,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,false,,false,5.67,3.31,julio,7.67,enero,,,,,,,,,,,,,0.8,1656,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/huechuraba
+Independencia,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,false,,false,5.72,3.41,julio,7.68,enero,,,,,,,,,,,,,0.8,1670,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/independencia
+La Cisterna,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,false,,false,5.75,3.51,julio,7.63,enero,,,,,,,,,,,,,0.8,1679,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/la-cisterna
+La Florida,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,false,,false,5.71,3.49,julio,7.62,enero,,,,,,,,,,,,,0.8,1667,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/la-florida
+La Granja,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,false,,false,5.73,3.51,junio,7.64,enero,,,,,,,,,,,,,0.8,1673,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/la-granja
+La Pintana,Metropolitana,central,true,CGE,cge,2026-12-01,248.512,1080.41,103.533,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,5.75,3.51,julio,7.69,enero,,,,,,,,,,,,,0.8,1679,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/la-pintana
+La Reina,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,true,por interpolación geográfica y de altitud con Santiago y Providencia,false,5.8,3.51,julio,7.72,enero,,,,,,,,,,,,,0.8,1694,https://solar.minenergia.cl/,,https://www.solarprochile.com/solar-en/la-reina
+Las Condes,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,true,por interpolación geográfica y de altitud con Santiago y Providencia,false,5.8,3.35,julio,7.68,enero,,,,,,,,,,,,,0.8,1694,https://solar.minenergia.cl/,,https://www.solarprochile.com/solar-en/las-condes
+Lo Barnechea,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,true,"por interpolación geográfica y de altitud para el núcleo urbano, no para el sector cordillerano",false,5.8,3.63,julio,7.82,enero,,,,,,,,,,,,,0.8,1694,https://solar.minenergia.cl/,,https://www.solarprochile.com/solar-en/lo-barnechea
+Lo Espejo,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,false,,false,5.76,3.55,junio,7.63,enero,,,,,,,,,,,,,0.8,1682,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/lo-espejo
+Lo Prado,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,false,,false,5.77,3.48,junio,7.68,enero,,,,,,,,,,,,,0.8,1685,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/lo-prado
+Macul,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,false,,false,5.68,3.29,julio,7.68,enero,,,,,,,,,,,,,0.8,1659,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/macul
+Maipú,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,false,,false,5.79,3.52,junio,7.68,enero,,,,,,,,,,,,,0.8,1691,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/maipu
+Ñuñoa,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,true,"por interpolación con Santiago y Providencia, consultadas a pocos kilómetros",false,5.7,3.28,julio,7.68,enero,,,,,,,,,,,,,0.8,1664,https://solar.minenergia.cl/,,https://www.solarprochile.com/solar-en/nunoa
+Pedro Aguirre Cerda,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,false,,false,5.76,3.5,junio,7.68,enero,,,,,,,,,,,,,0.8,1682,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/pedro-aguirre-cerda
+Peñalolén,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,false,,false,5.69,3.38,julio,7.7,enero,,,,,,,,,,,,,0.8,1661,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/penalolen
+Providencia,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,false,,false,5.73,3.45,julio,7.69,enero,,,,,,,,,,,,,0.8,1673,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/providencia
+Pudahuel,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,false,,false,5.78,3.5,junio,7.67,enero,,,,,,,,,,,,,0.8,1688,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/pudahuel
+Quilicura,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,false,,false,5.89,3.59,junio,7.79,enero,,,,,,,,,,,,,0.8,1720,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/quilicura
+Quinta Normal,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,false,,false,5.76,3.49,junio,7.69,enero,,,,,,,,,,,,,0.8,1682,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/quinta-normal
+Recoleta,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,false,,false,5.74,3.46,junio,7.68,enero,,,,,,,,,,,,,0.8,1676,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/recoleta
+Renca,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,234.555,738.1,103.0873,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,false,,false,5.77,3.35,julio,7.71,enero,,,,,,,,,,,,,0.8,1685,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/renca
+San Joaquín,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,false,,false,5.7,3.44,julio,7.62,enero,,,,,,,,,,,,,0.8,1664,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/san-joaquin
+San Miguel,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,false,,false,5.71,3.38,julio,7.68,enero,,,,,,,,,,,,,0.8,1667,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/san-miguel
+San Ramón,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,false,,false,5.73,3.52,julio,7.63,enero,,,,,,,,,,,,,0.8,1673,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/san-ramon
+Vitacura,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,true,por interpolación geográfica y de altitud con Santiago y Providencia,false,5.8,3.48,julio,7.68,enero,,,,,,,,,,,,,0.8,1694,https://solar.minenergia.cl/,,https://www.solarprochile.com/solar-en/vitacura
+Puente Alto,Metropolitana,central,true,CGE,cge,2026-12-01,243.965,1080.41,103.533,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,5.85,3.59,julio,7.79,enero,,,,,,,,,,,,,0.8,1708,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/puente-alto
+Pirque,Metropolitana,central,true,CGE,cge,2026-12-01,240.288,1080.41,96.622,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,5.88,3.51,junio,7.88,enero,,,,,,,,,,,,,0.8,1717,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/pirque
+San José de Maipo,Metropolitana,central,true,CGE,cge,2026-12-01,224.511,1080.41,83.365,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,5.72,3.02,julio,7.98,enero,,,,,,,,,,,,,0.8,1670,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/san-jose-de-maipo
+Colina,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,263.881,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,false,,false,6.15,3.83,junio,8.06,febrero,,,,,,,,,,,,,0.8,1796,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/colina
+Lampa,Metropolitana,central,true,Enel Distribución Chile,enel,2026-12-01,243.327,738.1,110.4588,true,false,https://www.enel.cl/content/dam/enel-cl/es/personas/informacion-de-utilidad/tarifas-y-reglamentos/tarifas/tarifas-reguladas/2026/Enel%20Distribuci%C3%B3n%20Chile%20SA._Tarifas%20Suministro%20El%C3%A9ctrico%208T_%20VAD%205T%20Diciembre%20de%202026.pdf,2026-12,true,false,,false,6.18,3.9,junio,8.05,enero,,,,,,,,,,,,,0.8,1805,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/lampa
+Tiltil,Metropolitana,central,true,Empresa Eléctrica Municipal de Til Til (EEMTT),eemtt,2026-12-01,258.289,5182.06,141.423,true,false,https://electricatiltil.cl/wp-content/uploads/Suministro-2026-Diciembre.pdf,2026-12,true,false,,false,6.28,3.88,junio,8.08,febrero,,,,,,,,,,,,,0.8,1834,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/til-til
+San Bernardo,Metropolitana,central,true,CGE,cge,2026-12-01,248.512,1080.41,103.533,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,5.8,3.56,julio,7.7,enero,,,,,,,,,,,,,0.8,1694,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/san-bernardo
+Buin,Metropolitana,central,true,CGE,cge,2026-12-01,262.146,1080.41,105.74,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,6,3.74,junio,7.94,enero,,,,,,,,,,,,,0.8,1752,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/buin
+Calera de Tango,Metropolitana,central,true,CGE,cge,2026-12-01,248.512,1080.41,103.533,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,5.91,3.64,junio,7.84,enero,,,,,,,,,,,,,0.8,1726,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/calera-de-tango
+Paine,Metropolitana,central,true,CGE,cge,2026-12-01,262.146,1080.41,105.74,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,5.97,3.66,junio,7.94,enero,,,,,,,,,,,,,0.8,1743,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/paine
+Melipilla,Metropolitana,central,true,CGE,cge,2026-12-01,262.146,,,false,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,5.8,3.5,junio,7.69,enero,,,,,,,,,,,,,0.8,1694,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/melipilla
+Alhué,Metropolitana,central,true,CGE,cge,2026-12-01,253.747,,,false,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,5.9,3.55,junio,7.92,enero,,,,,,,,,,,,,0.8,1723,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/alhue
+Curacaví,Metropolitana,central,true,CGE,cge,2026-12-01,258.914,,,false,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,5.96,3.56,junio,7.95,enero,7.95,7.82,7.27,5.84,3.99,3.56,3.61,4.36,5.46,6.4,7.39,7.83,0.8,1740,https://solar.minenergia.cl/,2026-12,https://www.solarprochile.com/solar-en/curacavi
+María Pinto,Metropolitana,central,true,CGE,cge,2026-12-01,240.288,,,false,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,5.82,3.42,junio,7.78,enero,,,,,,,,,,,,,0.8,1699,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/maria-pinto
+San Pedro,Metropolitana,central,true,CGE,cge,2026-12-01,248.379,,,false,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,5.74,3.47,junio,7.56,enero,,,,,,,,,,,,,0.8,1676,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/san-pedro-melipilla
+Talagante,Metropolitana,central,true,CGE,cge,2026-12-01,248.512,1080.41,103.533,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,5.97,3.66,junio,7.89,enero,,,,,,,,,,,,,0.8,1743,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/talagante
+El Monte,Metropolitana,central,true,CGE,cge,2026-12-01,262.146,,,false,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,5.94,3.61,junio,7.88,enero,,,,,,,,,,,,,0.8,1734,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/el-monte
+Isla de Maipo,Metropolitana,central,true,CGE,cge,2026-12-01,262.146,,,false,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,5.98,3.62,junio,7.92,enero,,,,,,,,,,,,,0.8,1746,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/isla-de-maipo
+Padre Hurtado,Metropolitana,central,true,CGE,cge,2026-12-01,248.512,,,false,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,5.93,3.64,junio,7.85,enero,,,,,,,,,,,,,0.8,1732,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/padre-hurtado
+Peñaflor,Metropolitana,central,true,CGE,cge,2026-12-01,248.512,1080.41,103.533,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,5.97,3.67,junio,7.89,enero,,,,,,,,,,,,,0.8,1743,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/penaflor
+Rancagua,O'Higgins,central,true,CGE,cge,2026-12-01,262.146,1080.41,105.74,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,5.83,3.37,julio,7.97,enero,7.97,7.83,7.28,5.68,4.02,3.41,3.37,3.93,5.32,6.1,7.32,7.71,0.8,1702,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/rancagua
+Codegua,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Coinco,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Coltauco,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Doñihue,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Graneros,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Las Cabras,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Machalí,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Malloa,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Mostazal,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Olivar,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Peumo,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Pichidegua,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Quinta de Tilcoco,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Rengo,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Requínoa,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+San Vicente,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Pichilemu,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+La Estrella,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Litueche,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Marchigüe,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Navidad,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Paredones,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+San Fernando,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Chépica,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Chimbarongo,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Lolol,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Nancagua,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Palmilla,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Peralillo,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Placilla,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Pumanque,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Santa Cruz,O'Higgins,central,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Talca,Maule,sur_centro,true,CGE,cge,2026-12-01,262.146,1080.41,105.74,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Constitución,Maule,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Curepto,Maule,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Empedrado,Maule,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Maule,Maule,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Pelarco,Maule,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Pencahue,Maule,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Río Claro,Maule,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+San Clemente,Maule,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+San Rafael,Maule,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Cauquenes,Maule,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Chanco,Maule,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Pelluhue,Maule,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Curicó,Maule,sur_centro,true,CGE,cge,2026-12-01,262.146,1080.41,105.74,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Hualañé,Maule,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Licantén,Maule,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Molina,Maule,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Rauco,Maule,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Romeral,Maule,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Sagrada Familia,Maule,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Teno,Maule,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Vichuquén,Maule,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Linares,Maule,sur_centro,true,CGE,cge,2026-12-01,272.55,1080.41,105.74,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,5.28,2.38,junio,7.78,enero,7.78,7.61,6.8,4.85,2.96,2.38,2.38,3.37,4.93,5.85,7.04,7.37,0.8,1542,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/linares
+Colbún,Maule,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Longaví,Maule,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Parral,Maule,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Retiro,Maule,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+San Javier,Maule,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Villa Alegre,Maule,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Yerbas Buenas,Maule,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Chillán,Ñuble,sur_centro,true,CGE,cge,2026-12-01,277.617,1080.41,105.74,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,5.4,2.69,junio,7.69,enero,7.69,7.57,6.78,5.13,3.29,2.69,2.7,3.53,5.19,5.9,7,7.34,0.8,1577,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/chillan
+Bulnes,Ñuble,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Chillán Viejo,Ñuble,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+El Carmen,Ñuble,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Pemuco,Ñuble,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Pinto,Ñuble,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Quillón,Ñuble,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+San Ignacio,Ñuble,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Yungay,Ñuble,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Cobquecura,Ñuble,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Coelemu,Ñuble,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Ninhue,Ñuble,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Portezuelo,Ñuble,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Quirihue,Ñuble,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Ránquil,Ñuble,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Treguaco,Ñuble,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+San Carlos,Ñuble,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Coihueco,Ñuble,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Ñiquén,Ñuble,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+San Fabián,Ñuble,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+San Nicolás,Ñuble,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Concepción,Biobío,sur_centro,true,CGE,cge,2026-12-01,262.146,1080.41,105.74,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,5.27,2.73,julio,7.27,enero,7.27,7.05,6.53,4.97,3.27,2.83,2.73,3.53,5.17,5.94,6.85,7.11,0.8,1539,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/concepcion
+Coronel,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Chiguayante,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Florida,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Hualqui,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Lota,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Penco,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+San Pedro de la Paz,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Santa Juana,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Talcahuano,Biobío,sur_centro,true,CGE,cge,2026-12-01,262.146,1080.41,105.74,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Tomé,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Hualpén,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Lebu,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Arauco,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Cañete,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Contulmo,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Curanilahue,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Los Álamos,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Tirúa,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Los Ángeles,Biobío,sur_centro,true,CGE,cge,2026-12-01,287.554,1080.41,98.682,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Antuco,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Cabrero,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Laja,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Mulchén,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Nacimiento,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Negrete,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Quilaco,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Quilleco,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+San Rosendo,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Santa Bárbara,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Tucapel,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Yumbel,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Alto Biobío,Biobío,sur_centro,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Temuco,Araucanía,sur,true,CGE,cge,2026-12-01,277.617,1080.41,105.74,true,false,https://www.cge.cl/wp-content/uploads/2026/12/Tarifas-de-Suministro-Electrico-vigentes-a-partir-del-1-de-diciembre-2026.pdf,2026-12,true,false,,false,4.62,2.2,junio,7.03,enero,7.03,6.68,5.65,4.01,2.92,2.2,2.32,3.02,4.37,4.89,5.82,6.49,0.8,1349,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/temuco
+Carahue,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Cunco,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Curarrehue,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Freire,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Galvarino,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Gorbea,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Lautaro,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Loncoche,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Melipeuco,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Nueva Imperial,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Padre Las Casas,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Perquenco,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Pitrufquén,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Pucón,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Saavedra,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Teodoro Schmidt,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Toltén,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Vilcún,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Villarrica,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Cholchol,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Angol,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Collipulli,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Curacautín,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Ercilla,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Lonquimay,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Los Sauces,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Lumaco,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Purén,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Renaico,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Traiguén,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Victoria,Araucanía,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Valdivia,Los Ríos,sur,true,SAESA,saesa,2026-11-01,254.203,1246.485,86.161,true,false,https://web.gruposaesa.cl/web/saesa/pago-y-boleta/tarifas-vigentes,2026-12,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Corral,Los Ríos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Lanco,Los Ríos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Los Lagos,Los Ríos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Máfil,Los Ríos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Mariquina,Los Ríos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Paillaco,Los Ríos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Panguipulli,Los Ríos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+La Unión,Los Ríos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Futrono,Los Ríos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Lago Ranco,Los Ríos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Río Bueno,Los Ríos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Puerto Montt,Los Lagos,sur,true,SAESA,saesa,2026-11-01,255.377,1246.485,83.539,true,false,https://web.gruposaesa.cl/web/saesa/pago-y-boleta/tarifas-vigentes,2026-12,true,false,,false,3.85,1.87,junio,6.09,enero,6.09,5.48,4.4,2.98,2.23,1.87,1.96,2.61,3.73,4.17,4.99,5.66,0.8,1124,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/puerto-montt
+Calbuco,Los Lagos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Cochamó,Los Lagos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Fresia,Los Lagos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Frutillar,Los Lagos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Los Muermos,Los Lagos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Llanquihue,Los Lagos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Maullín,Los Lagos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Puerto Varas,Los Lagos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Castro,Los Lagos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Ancud,Los Lagos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Chonchi,Los Lagos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Curaco de Vélez,Los Lagos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Dalcahue,Los Lagos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Puqueldón,Los Lagos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Queilén,Los Lagos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Quellón,Los Lagos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Quemchi,Los Lagos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Quinchao,Los Lagos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Osorno,Los Lagos,sur,true,SAESA,saesa,2026-11-01,265.121,1246.485,91.728,true,false,https://web.gruposaesa.cl/web/saesa/pago-y-boleta/tarifas-vigentes,2026-12,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Puerto Octay,Los Lagos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Purranque,Los Lagos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Puyehue,Los Lagos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Río Negro,Los Lagos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+San Juan de la Costa,Los Lagos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+San Pablo,Los Lagos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Chaitén,Los Lagos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Futaleufú,Los Lagos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Hualaihué,Los Lagos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Palena,Los Lagos,sur,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Coyhaique,Aysén,austral,true,Edelaysen,edelaysen,2026-11-01,286.915,1319.135,117.971,true,false,https://web.gruposaesa.cl/web/saesa/pago-y-boleta/tarifas-vigentes,2026-12,true,false,,false,4.7,3.3,junio,6.1,enero,6.1,5.77,4.87,4.17,3.56,3.3,3.35,3.68,4.53,5.3,5.67,6.07,0.8,1372,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/coyhaique
+Lago Verde,Aysén,austral,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Aysén,Aysén,austral,true,Edelaysen,edelaysen,2026-11-01,286.915,1319.135,117.971,true,false,https://web.gruposaesa.cl/web/saesa/pago-y-boleta/tarifas-vigentes,2026-12,true,false,,false,3.92,2.91,junio,5.14,enero,5.14,4.91,3.92,3.34,3.25,2.91,3.04,2.96,3.87,4.1,4.47,5.1,0.8,1145,https://solar.minenergia.cl/,2026-09,https://www.solarprochile.com/solar-en/aysen
+Cisnes,Aysén,austral,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Guaitecas,Aysén,austral,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Cochrane,Aysén,austral,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+O'Higgins (Aysén),Aysén,austral,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Tortel,Aysén,austral,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Chile Chico,Aysén,austral,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Río Ibáñez,Aysén,austral,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Punta Arenas,Magallanes,austral,true,Edelmag,edelmag,2026-12-01,255.42,2346.18,83.268,true,false,https://www.edelmag.cl/wp-content/uploads/2026/12/EDELMAG-Tarifas-Suministro-diciembre-2026-PNP.8T.pdf,2026-12,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Laguna Blanca,Magallanes,austral,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Río Verde,Magallanes,austral,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+San Gregorio,Magallanes,austral,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Cabo de Hornos,Magallanes,austral,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Antártica,Magallanes,austral,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Porvenir,Magallanes,austral,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Primavera,Magallanes,austral,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Timaukel,Magallanes,austral,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Puerto Natales,Magallanes,austral,true,Edelmag,edelmag,2026-12-01,255.42,2346.18,83.268,true,false,https://www.edelmag.cl/wp-content/uploads/2026/12/EDELMAG-Tarifas-Suministro-diciembre-2026-PNP.8T.pdf,2026-12,false,,,,,,,,,,,,,,,,,,,,,,,,,
+Torres del Paine,Magallanes,austral,false,,,,,,,,,,,false,,,,,,,,,,,,,,,,,,,,,,,,,

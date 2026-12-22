@@ -1,0 +1,53 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  node:
+    name: npm package (Node ${{ matrix.node }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ['18', '20', '22']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Install
+        working-directory: npm
+        run: npm ci
+      - name: Build and test
+        working-directory: npm
+        run: npm test
+      - name: Run the README example
+        run: node examples/example.mjs
+
+  python:
+    name: Python package (Python ${{ matrix.python }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.9', '3.11', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Test
+        working-directory: python
+        run: PYTHONPATH=src python -m unittest discover -s tests -v
+      - name: Run the README examples
+        run: |
+          PYTHONPATH=python/src python examples/example.py
+          python examples/read_data.py
+      - name: Check that the data copies match
+        run: python tools/check_data.py

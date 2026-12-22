@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software or its data, please cite it as below."
+type: software
+title: "calculo-solar-chile: solar calculations and open data for the 346 comunas of Chile"
+abstract: >-
+  Solar calculations for Chile in TypeScript and Python (PV generation and Net Billing savings), with open data
+  for the 346 comunas: BT1 residential electricity tariff, Net Billing injection price and peak sun hours, each
+  row with its source and date. Data version 2026-12-21.
+version: "1.0.0"
+license:
+  - MIT
+  - CC-BY-4.0
+url: "https://www.solarprochile.com/datos-abiertos"
+repository-code: "https://github.com/carlossolarpro/calculo-solar-chile"
+authors:
+  - name: "SolarPro Chile"
+    website: "https://www.solarprochile.com"
+keywords:
+  - solar energy
+  - photovoltaics
+  - electricity tariff
+  - Net Billing
+  - peak sun hours
+  - Chile
+  - open data
+references:
+  - type: data
+    title: "Explorador Solar"
+    authors:
+      - name: "Ministerio de Energía de Chile"
+      - name: "Universidad de Chile"
+    url: "https://solar.minenergia.cl/"
+    notes: "Peak sun hours, 2004-2016 climatology. Consulted in 2026-09 and 2026-12."

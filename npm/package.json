@@ -1,0 +1,49 @@
+{
+  "name": "calculo-solar-chile",
+  "version": "1.0.0",
+  "description": "Cálculo solar para Chile: horas de sol y tarifa eléctrica de las 346 comunas, generación de paneles solares y ahorro con Net Billing. Datos de SolarPro Chile.",
+  "keywords": [
+    "solar",
+    "chile",
+    "net-billing",
+    "paneles-solares",
+    "fotovoltaica",
+    "energia",
+    "energia-solar",
+    "tarifa-electrica",
+    "explorador-solar",
+    "comunas"
+  ],
+  "homepage": "https://www.solarprochile.com/datos-abiertos",
+  "author": "SolarPro Chile",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "LICENSE-DATOS"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/calculo.test.mjs",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
