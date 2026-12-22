@@ -192,7 +192,7 @@ There is a [`CITATION.cff`](./CITATION.cff) file. In code: `COMO_CITAR` and `ATR
 
 ## Licenses
 
-- Code: MIT. See [`LICENSE`](./LICENSE).
+- Code (`npm/`, `python/`, `examples/` and `tools/`): MIT. See [`LICENSE`](./LICENSE).
 - Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [`LICENSE-DATA`](./LICENSE-DATA). You can use
   it, also commercially, as long as you credit **SolarPro Chile (solarprochile.com)**.
 

@@ -5,11 +5,9 @@ title: "calculo-solar-chile: solar calculations and open data for the 346 comuna
 abstract: >-
   Solar calculations for Chile in TypeScript and Python (PV generation and Net Billing savings), with open data
   for the 346 comunas: BT1 residential electricity tariff, Net Billing injection price and peak sun hours, each
-  row with its source and date. Data version 2026-12-21.
+  row with its source and date. Code under MIT, data under CC BY 4.0. Data version 2026-12-21.
 version: "1.0.0"
-license:
-  - MIT
-  - CC-BY-4.0
+license: MIT
 url: "https://www.solarprochile.com/datos-abiertos"
 repository-code: "https://github.com/carlossolarpro/calculo-solar-chile"
 authors:

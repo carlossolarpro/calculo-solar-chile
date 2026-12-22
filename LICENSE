@@ -19,7 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-This license covers the source code in npm/, python/, examples/ and tools/.
-The data (data/, npm/src/datos.ts and python/src/calculo_solar_chile/datos.json)
-is licensed separately under CC BY 4.0: see LICENSE-DATA.
